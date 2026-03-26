@@ -1,0 +1,64 @@
+{
+  "applications": [
+    {
+      "username": "user",
+      "fullName": "Иванов Иван Иванович",
+      "serviceType": "Справка",
+      "status": "выполнено",
+      "details": "Справка с места работы",
+      "passportData": "4510 123456",
+      "address": "г. Москва, ул. Ленина, д.1",
+      "phone": "+71111111111",
+      "cost": 200,
+      "submissionDate": "2024-12-01",
+      "result": "",
+      "document": "",
+      "id": 101
+    },
+    {
+      "id": 102,
+      "username": "user",
+      "fullName": "Иванов Иван Иванович",
+      "serviceType": "Загранпаспорт",
+      "status": "в обработке",
+      "submissionDate": "2024-12-02",
+      "cost": 5000,
+      "details": "Новый загранпаспорт",
+      "passportData": "4510 123456",
+      "address": "г. Москва, ул. Ленина, д.1",
+      "phone": "+71111111111",
+      "result": "",
+      "document": ""
+    },
+    {
+      "id": 103,
+      "username": "user",
+      "fullName": "Петрова Анна Сергеевна",
+      "serviceType": "Выписка",
+      "status": "выполнено",
+      "submissionDate": "2024-12-05",
+      "cost": 350,
+      "details": "Выписка из ЕГРН",
+      "passportData": "4511 654321",
+      "address": "г. Санкт-Петербург, Невский пр., д.10",
+      "phone": "+72222222222",
+      "result": "Выписка выдана 10.12.2024",
+      "document": "pasport.pdf"
+    },
+    {
+      "username": "user",
+      "fullName": "Сырова Дарья Евгеньевна ",
+      "serviceType": "Справка",
+      "status": "подано",
+      "details": "данных нет",
+      "passportData": "4510 123457",
+      "address": "г. Москва, ул. Ленина, д.2",
+      "phone": "+71111111114",
+      "document": "",
+      "cost": 200,
+      "submissionDate": "2026-03-23",
+      "result": "",
+      "id": 104
+    }
+  ]
+}
